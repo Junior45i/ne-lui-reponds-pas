@@ -1,12 +1,14 @@
 # Ne lui réponds pas
 
-[**Jouer dans le navigateur**](https://junior45i.github.io/ne-lui-reponds-pas/)
+[**Jouer dans le navigateur**](https://junior45i.github.io/ne-lui-reponds-pas/) · [Télécharger la première version hors ligne](https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v1.0.0/Ne-lui-reponds-pas-v1.zip)
 
 Bruxelles, 2 h 13. Tu viens reprendre les affaires de ta mère. Son numéro s’affiche sur ton téléphone.
 
 Jeu d’horreur en français, à la première personne, pour adultes. Une partie dure environ dix minutes. Le jeu évoque le deuil et comporte des poursuites, des sons brusques et des lumières vacillantes. Le menu Réglages permet de réduire les flashs, de modifier le volume et d’activer les sous-titres.
 
 Utilise un ordinateur avec un navigateur compatible WebGL 2, un clavier et une souris. Laisse le chargement se terminer, puis clique sur **Entrer**. Au casque, commence à volume modéré.
+
+Sous Windows, pour jouer hors ligne, choisissez **Extraire tout** sur le ZIP. Ouvrez ensuite **Ne-lui-reponds-pas.html** dans Chrome ou Edge.
 
 | Action | Commande |
 | --- | --- |
