@@ -5,7 +5,7 @@ const channel=process.argv[2]
 const b=await chromium.launch({channel,args:['--use-angle=swiftshader']})
 console.log(process.platform,channel,b.version())
 try{
- for(const [mode,source] of Object.entries({web:'https://junior45i.github.io/ne-lui-reponds-pas/',zip:pathToFileURL('jeu/Ne-lui-reponds-pas.html').href})){
+ for(const [mode,source] of Object.entries({web:'https://junior45i.github.io/ne-lui-reponds-pas/?v=1.1.0',zip:pathToFileURL('jeu/Ne-lui-reponds-pas.html').href})){
   const page=await b.newPage({viewport:{width:720,height:450},reducedMotion:'reduce'})
   page.setDefaultTimeout(105000)
   const errors=[],requests=[]
@@ -34,7 +34,7 @@ try{
   console.log(mode,renderer)
   await page.click('#play')
   await page.waitForSelector('#hud:visible')
-  await page.waitForFunction(()=>window.decoded===39)
+  await page.waitForFunction(()=>window.decoded===64)
   await page.keyboard.press('e')
   await page.keyboard.down('w')
   await page.evaluate(async()=>{for(let i=0;i<24;i++)await new Promise(requestAnimationFrame)})
@@ -46,7 +46,7 @@ try{
   await page.waitForSelector('#pause:visible')
   if(mode==='zip')assert.equal(requests.length,0)
   assert.deepEqual(errors,[])
-  console.log(mode,'OK',await page.evaluate(()=>window.decoded),'voix',bytes,'octets image',requests.length,'requêtes HTTP')
+  console.log(mode,'OK',await page.evaluate(()=>window.decoded),'sons décodés',bytes,'octets image',requests.length,'requêtes HTTP')
   await page.close()
  }
 }finally{await b.close()}

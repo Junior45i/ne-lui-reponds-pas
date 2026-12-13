@@ -1,6 +1,8 @@
 # Ne lui réponds pas
 
-[**Jouer dans le navigateur**](https://junior45i.github.io/ne-lui-reponds-pas/) · [Télécharger la première version hors ligne](https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v1.0.0/Ne-lui-reponds-pas-v1.zip)
+[**Jouer dans le navigateur**](https://junior45i.github.io/ne-lui-reponds-pas/) · [Télécharger la version 1.1 hors ligne](https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v1.1.0/Ne-lui-reponds-pas-v1.1.zip)
+
+La version 1.1 apporte des voix retravaillées, des pas qui répondent aux tiens et des sons étouffés par les portes.
 
 Bruxelles, 2 h 13. Tu viens reprendre les affaires de ta mère. Son numéro s’affiche sur ton téléphone.
 
@@ -8,7 +10,7 @@ Jeu d’horreur en français, à la première personne, pour adultes. Une partie
 
 Utilise un ordinateur avec un navigateur compatible WebGL 2, un clavier et une souris. Laisse le chargement se terminer, puis clique sur **Entrer**. Au casque, commence à volume modéré.
 
-Sous Windows, pour jouer hors ligne, choisissez **Extraire tout** sur le ZIP. Ouvrez ensuite **Ne-lui-reponds-pas.html** dans Chrome ou Edge.
+Sous Windows, pour jouer hors ligne, sélectionne **Extraire tout** sur le ZIP. Ouvre ensuite **Ne-lui-reponds-pas.html** dans Chrome ou Edge.
 
 | Action | Commande |
 | --- | --- |
@@ -27,4 +29,4 @@ Sous Windows, pour jouer hors ligne, choisissez **Extraire tout** sur le ZIP. Ou
 
 Les décors, les objets, la créature et les animations ont été produits dans Blender. Les surfaces utilisent des textures originales et onze familles de matériaux de [Poly Haven sous CC0](https://polyhaven.com/license). Les artistes sont indiqués dans [les crédits des textures](licences/matieres.md).
 
-Les dialogues ont été synthétisés localement à partir de descriptions de personnages inventés avec [Qwen3-TTS VoiceDesign](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign), via [MLX Audio](https://github.com/Blaizzy/mlx-audio). Le son spatial utilise Web Audio. Ce dépôt contient la version distribuable du jeu. Les licences de [Three.js](licences/three.txt) et de [meshoptimizer](licences/meshoptimizer.md) accompagnent la distribution.
+Les dialogues ont été synthétisés localement à partir de descriptions de personnages inventés avec [Qwen3-TTS VoiceDesign](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign) et [Qwen3-TTS Base](https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit), via [MLX Audio](https://github.com/Blaizzy/mlx-audio). Le son spatial utilise Web Audio. Ce dépôt contient la version distribuable du jeu. Les licences de [Three.js](licences/three.txt) et de [meshoptimizer](licences/meshoptimizer.md) accompagnent la distribution.
