@@ -5,7 +5,7 @@ const channel=process.argv[2]
 const b=await chromium.launch({channel,args:['--use-angle=swiftshader']})
 console.log(process.platform,channel,b.version())
 try{
- for(const [mode,source] of Object.entries({web:'https://junior45i.github.io/ne-lui-reponds-pas/?v=1.1.0',zip:pathToFileURL('jeu/Ne-lui-reponds-pas.html').href})){
+ for(const [mode,source] of Object.entries({web:'https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.2',zip:pathToFileURL('jeu/Ne-lui-reponds-pas.html').href})){
   const page=await b.newPage({viewport:{width:720,height:450},reducedMotion:'reduce'})
   page.setDefaultTimeout(105000)
   const errors=[],requests=[]
@@ -34,7 +34,7 @@ try{
   console.log(mode,renderer)
   await page.click('#play')
   await page.waitForSelector('#hud:visible')
-  await page.waitForFunction(()=>window.decoded===64)
+  await page.waitForFunction(()=>window.decoded===86)
   await page.keyboard.press('e')
   await page.keyboard.down('w')
   await page.evaluate(async()=>{for(let i=0;i<24;i++)await new Promise(requestAnimationFrame)})
@@ -42,6 +42,12 @@ try{
   await page.keyboard.press('f')
   const bytes=(await page.screenshot({type:'png'})).length
   assert.ok(bytes>11000)
+  await page.keyboard.press('j')
+  await page.waitForSelector('#journal:visible')
+  assert.equal(await page.textContent('#bookTitle'),'Carnet de Louis')
+  assert.equal(await page.locator('#evidence [data-page=signal]').count(),0)
+  await page.click('#closeBook')
+  await page.waitForSelector('#hud:visible')
   await page.keyboard.press('p')
   await page.waitForSelector('#pause:visible')
   if(mode==='zip')assert.equal(requests.length,0)

@@ -1,0 +1,46 @@
+{
+  "cour": {
+    "center": [
+      0,
+      4.76,
+      1.56,
+      13.8,
+      12.5
+    ],
+    "meshes": [
+      "cour_paves",
+      "cour_pierre",
+      "cour_aged",
+      "cour_fonte",
+      "cour_briques",
+      "cour_trim",
+      "cour_lime",
+      "cour_oak",
+      "cour_planks",
+      "cour_fond_briques",
+      "cour_fond_pierre",
+      "cour_fond_paint",
+      "cour_fond_trim",
+      "cour_fond_fonte",
+      "cour_fond_rideau",
+      "cour_fond_damask",
+      "cour_fond_aged",
+      "cour_fond_walnut",
+      "cour_droite_lime",
+      "cour_droite_pierre",
+      "cour_droite_paint",
+      "cour_droite_trim",
+      "cour_droite_rideau",
+      "cour_droite_fonte",
+      "cour_droite_briques",
+      "cour_gauche_lime",
+      "cour_gauche_pierre",
+      "cour_gauche_paint",
+      "cour_gauche_trim",
+      "cour_gauche_rideau",
+      "cour_gauche_fonte",
+      "cour_gauche_briques",
+      "cour_velo_fonte"
+    ]
+  }
+}

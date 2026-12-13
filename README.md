@@ -1,8 +1,10 @@
 # Ne lui réponds pas
 
-[**Jouer dans le navigateur**](https://junior45i.github.io/ne-lui-reponds-pas/) · [Télécharger la version 1.1 hors ligne](https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v1.1.0/Ne-lui-reponds-pas-v1.1.zip)
+[**Jouer à la V2 d’essai**](https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.2) · [Télécharger le ZIP pour Windows et Mac](https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v2.0.0-rc.2/Ne-lui-reponds-pas-v2-rc2.zip)
 
-La version 1.1 apporte des voix retravaillées, des pas qui répondent aux tiens et des sons étouffés par les portes.
+Cette version d’essai ajoute le carnet de Louis, les deux faces de la cassette et de nouveaux événements. Les décors utilisent des matières retravaillées dans Blender. La page en ligne utilise leurs versions allégées. Le calcul de lumière est provisoire.
+
+La résolution Automatique privilégie la fluidité. Le réglage fixe 4K concerne la taille de l’image.
 
 Bruxelles, 2 h 13. Tu viens reprendre les affaires de ta mère. Son numéro s’affiche sur ton téléphone.
 
@@ -20,6 +22,10 @@ Sous Windows, pour jouer hors ligne, sélectionne **Extraire tout** sur le ZIP. 
 | Écouter à la porte | Maintenir R |
 | Courir, s’accroupir | Maj, C |
 | Lampe | F |
+| Carnet et enregistrements | J |
+| Photo reçue ou autre journal | T |
+| Agrandir une pièce lue | Molette ou + |
+| Indice | H |
 | Pause et réglages | Échap ou P |
 | Quitter la partie | X |
 
@@ -27,6 +33,6 @@ Sous Windows, pour jouer hors ligne, sélectionne **Extraire tout** sur le ZIP. 
 
 ## Crédits
 
-Les décors, les objets, la créature et les animations ont été produits dans Blender. Les surfaces utilisent des textures originales et onze familles de matériaux de [Poly Haven sous CC0](https://polyhaven.com/license). Les artistes sont indiqués dans [les crédits des textures](licences/matieres.md).
+Les décors, les objets, la créature et les animations ont été produits dans Blender. Les surfaces utilisent des textures originales et vingt familles de matériaux de [Poly Haven sous CC0](https://polyhaven.com/license). Les artistes sont indiqués dans [les crédits des textures](licences/matieres.md).
 
-Les dialogues ont été synthétisés localement à partir de descriptions de personnages inventés avec [Qwen3-TTS VoiceDesign](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign) et [Qwen3-TTS Base](https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit), via [MLX Audio](https://github.com/Blaizzy/mlx-audio). Le son spatial utilise Web Audio. Ce dépôt contient la version distribuable du jeu. Les licences de [Three.js](licences/three.txt) et de [meshoptimizer](licences/meshoptimizer.md) accompagnent la distribution.
+Les dialogues ont été synthétisés localement à partir de descriptions de personnages inventés avec [Qwen3-TTS VoiceDesign](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign) et [Qwen3-TTS Base](https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit), via [MLX Audio](https://github.com/Blaizzy/mlx-audio). Le son spatial utilise Web Audio. Ce dépôt contient la version distribuable du jeu. Les licences de [Three.js](licences/three.txt), de [meshoptimizer](licences/meshoptimizer.md) et de [Basis Universal](licences/basis-universal.txt) accompagnent la distribution.

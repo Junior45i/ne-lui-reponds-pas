@@ -1,4 +1,4 @@
-name: Vérifier la 1.1 sous Windows
+name: Vérifier la V2 d’essai sous Windows
 on: workflow_dispatch
 permissions:
   contents: read
@@ -19,8 +19,8 @@ jobs:
         shell: pwsh
         run: |
           npm install --no-audit --no-fund --ignore-scripts --no-save playwright-core@1.66.0
-          Invoke-WebRequest "https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v1.1.0/Ne-lui-reponds-pas-v1.1.zip" -OutFile v1.zip
-          if ((Get-FileHash v1.zip -Algorithm SHA256).Hash -ne '1bf38dff50b6836ba4d9a91a6fbc609096a1093764b1d8626d3f14eeede05188') { throw 'Archive inattendue' }
-          Expand-Archive -Path v1.zip -DestinationPath jeu
+          Invoke-WebRequest "https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v2.0.0-rc.2/Ne-lui-reponds-pas-v2-rc2.zip" -OutFile v2.zip
+          if ((Get-FileHash v2.zip -Algorithm SHA256).Hash -ne '597e43965c98800260df53e9a797285d34d0a147d1eab2e1791c69c85c9a0b62') { throw 'Archive inattendue' }
+          Expand-Archive -Path v2.zip -DestinationPath jeu
       - name: Ouvrir la page et la version hors ligne
         run: node .github/windows.mjs ${{ matrix.canal }}
