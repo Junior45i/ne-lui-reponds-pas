@@ -4,7 +4,7 @@ const sha=process.env.GITHUB_SHA
 assert.match(sha,/^[a-f0-9]{40}$/)
 const raw='https://raw.githubusercontent.com/Junior45i/ne-lui-reponds-pas/'+sha+'/'
 const paths={}
-for(const key of ['flat.glb','tenant.glb','figures.glb','cour.glb',...readdirSync('gi').map(name=>'gi/'+name)]){
+for(const key of ['parquet.jpg','flat.glb','tenant.glb','figures.glb','cour.glb',...readdirSync('gi').map(name=>'gi/'+name)]){
  paths[key]=raw+key
 }
 mkdirSync('site',{recursive:true})
@@ -12,7 +12,7 @@ for(const dir of ['voix','sons','lectures','visions','licences','assets']){
  cpSync(dir,'site/'+dir,{recursive:true})
  for(const f of readdirSync(dir))paths[dir+'/'+f]='./'+dir+'/'+f+'?v='+sha
 }
-for(const key of ['cour.json','plan.json','parquet.jpg']){
+for(const key of ['cour.json','plan.json']){
  cpSync(key,'site/'+key)
  paths[key]='./'+key+'?v='+sha
 }
