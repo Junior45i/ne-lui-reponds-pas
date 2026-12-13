@@ -16,9 +16,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Préparer les fichiers du jeu
-        run: |
-          mkdir site
-          cp -R index.html assets gi voix licences flat.glb tenant.glb plan.json parquet.jpg site/
+        run: node .github/pages.mjs
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: site
