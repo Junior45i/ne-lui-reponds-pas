@@ -1,0 +1,52 @@
+import {chromium} from 'playwright-core'
+import assert from 'node:assert/strict'
+import {pathToFileURL} from 'node:url'
+const channel=process.argv[2]
+const b=await chromium.launch({channel,args:['--use-angle=swiftshader']})
+console.log(process.platform,channel,b.version())
+try{
+ for(const [mode,source] of Object.entries({web:'https://junior45i.github.io/ne-lui-reponds-pas/',zip:pathToFileURL('jeu/Ne-lui-reponds-pas.html').href})){
+  const page=await b.newPage({viewport:{width:720,height:450},reducedMotion:'reduce'})
+  page.setDefaultTimeout(105000)
+  const errors=[],requests=[]
+  page.on('pageerror',err=>{errors.push(err.message);console.log(err.message)})
+  page.on('request',req=>{if(/^https?:/.test(req.url())) requests.push(req.url())})
+  page.on('response',res=>{if(res.status()>=400)errors.push(res.status()+' '+res.url())})
+  page.on('console',m=>{if(m.type()==='error')console.log(m.text().slice(0,320))})
+  await page.addInitScript(()=>{
+   localStorage.setItem('NL.quality','.55')
+   const decode=AudioContext.prototype.decodeAudioData
+   window.decoded=0
+   AudioContext.prototype.decodeAudioData=async function(...args){
+    const value=await decode.apply(this,args)
+    if(value.duration>0)window.decoded++
+    return value
+   }
+  })
+  await page.goto(source)
+  await page.waitForFunction(()=>!document.querySelector('#play').disabled||/WebGL|Indisponible/.test(document.querySelector('#play').textContent))
+  assert.equal(await page.textContent('#play'),'Entrer')
+  const renderer=await page.evaluate(()=>{
+   const gl=document.querySelector('canvas').getContext('webgl2')
+   const ext=gl.getExtension('WEBGL_debug_renderer_info')
+   return [gl.getParameter(gl.VERSION),gl.getParameter(ext?.UNMASKED_RENDERER_WEBGL||gl.RENDERER)]
+  })
+  console.log(mode,renderer)
+  await page.click('#play')
+  await page.waitForSelector('#hud:visible')
+  await page.waitForFunction(()=>window.decoded===39)
+  await page.keyboard.press('e')
+  await page.keyboard.down('w')
+  await page.evaluate(async()=>{for(let i=0;i<24;i++)await new Promise(requestAnimationFrame)})
+  await page.keyboard.up('w')
+  await page.keyboard.press('f')
+  const bytes=(await page.screenshot({type:'png'})).length
+  assert.ok(bytes>11000)
+  await page.keyboard.press('p')
+  await page.waitForSelector('#pause:visible')
+  if(mode==='zip')assert.equal(requests.length,0)
+  assert.deepEqual(errors,[])
+  console.log(mode,'OK',await page.evaluate(()=>window.decoded),'voix',bytes,'octets image',requests.length,'requêtes HTTP')
+  await page.close()
+ }
+}finally{await b.close()}

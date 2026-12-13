@@ -1,0 +1,26 @@
+name: Vérifier la V1 sous Windows
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  navigateur:
+    runs-on: windows-2025
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        canal: [msedge, chrome]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: .github
+      - name: Préparer le navigateur et contrôler le ZIP public
+        shell: pwsh
+        run: |
+          npm install --no-audit --no-fund --ignore-scripts --no-save playwright-core@1.66.0
+          Invoke-WebRequest "https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v1.0.0/Ne-lui-reponds-pas-v1.zip" -OutFile v1.zip
+          if ((Get-FileHash v1.zip -Algorithm SHA256).Hash -ne '9d32ab4ee7736100ba2fc8963bf6f21a070ee5a9d68263c2f560e67dcfe8b51e') { throw 'Archive inattendue' }
+          Expand-Archive -Path v1.zip -DestinationPath jeu
+      - name: Ouvrir la page et la version hors ligne
+        run: node .github/windows.mjs ${{ matrix.canal }}
