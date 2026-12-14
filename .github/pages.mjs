@@ -12,7 +12,7 @@ for(const dir of ['voix','sons','lectures','visions','licences','assets']){
  cpSync(dir,'site/'+dir,{recursive:true})
  for(const f of readdirSync(dir))paths[dir+'/'+f]='./'+dir+'/'+f+'?v='+sha
 }
-for(const key of ['cour.json','plan.json']){
+for(const key of ['cour.json','plan.json','bris.glb']){
  cpSync(key,'site/'+key)
  paths[key]='./'+key+'?v='+sha
 }

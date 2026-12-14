@@ -1,14 +1,16 @@
 # Ne lui réponds pas
 
-[**Jouer à la V2 d’essai**](https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.3) · [Télécharger le ZIP pour Windows et Mac](https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v2.0.0-rc.3/Ne-lui-reponds-pas-v2-rc3.zip)
+[**Jouer à la V2 RC4**](https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.4) · [Télécharger le ZIP pour Windows et Mac](https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v2.0.0-rc.4/Ne-lui-reponds-pas-v2-rc4.zip)
 
-Cette version d’essai reprend les visages, les regards et les expressions des trois personnages principaux dans Blender. Une partie dure environ dix minutes. Le carnet de Louis conserve les indices et les voix que tu as déjà entendus. La page en ligne utilise des matières allégées.
+La RC4 ajoute des apparitions en 3D, des cris et des bruits de proximité. Certaines rencontres dépendent de ce que tu regardes et de ta cachette. Le carnet de Louis conserve les indices et les voix que tu as déjà entendus. La page en ligne utilise des matières allégées.
 
 La résolution Automatique privilégie la fluidité. Le réglage fixe 4K concerne la taille de l’image.
 
 Bruxelles, 2 h 13. Tu viens reprendre les affaires de ta mère. Son numéro s’affiche sur ton téléphone.
 
-Jeu d’horreur en français, à la première personne, pour adultes. Une partie dure environ dix minutes. Le jeu évoque le deuil et comporte des poursuites, des sons brusques et des lumières vacillantes. Le menu Réglages permet de réduire les flashs, de modifier le volume et d’activer les sous-titres.
+Jeu d’horreur en français, à la première personne, pour adultes. Une partie dure environ dix minutes. Le jeu évoque le deuil et comporte des poursuites, des apparitions soudaines, des cris et des lumières vacillantes.
+
+**Réglages → Sursauts et cris** est sur **Intenses** par défaut. Choisis **Atténués** pour garder les visages à distance et baisser les cris, ou **Désactivés** pour retirer les nouveaux sursauts. Tu peux modifier ce choix en pause avec **P** ou **Échap**. Pour revenir aussitôt au titre, appuie sur **X**. Les mouvements, les flashs et le volume général se règlent séparément.
 
 Utilise un ordinateur avec un navigateur compatible WebGL 2, un clavier et une souris. Laisse le chargement se terminer, puis clique sur **Entrer**. Au casque, commence à volume modéré.
 
