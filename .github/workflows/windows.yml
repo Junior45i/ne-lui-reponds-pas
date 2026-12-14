@@ -19,8 +19,8 @@ jobs:
         shell: pwsh
         run: |
           npm install --no-audit --no-fund --ignore-scripts --no-save playwright-core@1.66.0
-          Invoke-WebRequest "https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v2.0.0-rc.2/Ne-lui-reponds-pas-v2-rc2.zip" -OutFile v2.zip
-          if ((Get-FileHash v2.zip -Algorithm SHA256).Hash -ne '597e43965c98800260df53e9a797285d34d0a147d1eab2e1791c69c85c9a0b62') { throw 'Archive inattendue' }
+          Invoke-WebRequest "https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v2.0.0-rc.3/Ne-lui-reponds-pas-v2-rc3.zip" -OutFile v2.zip
+          if ((Get-FileHash v2.zip -Algorithm SHA256).Hash -ne 'df4f34da6190d3014b602106e68d33853acc19a957674203d10c89b1cfa1a710') { throw 'Archive inattendue' }
           Expand-Archive -Path v2.zip -DestinationPath jeu
       - name: Ouvrir la page et la version hors ligne
         run: node .github/windows.mjs ${{ matrix.canal }}

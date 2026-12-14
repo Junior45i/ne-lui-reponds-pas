@@ -5,7 +5,7 @@ const channel=process.argv[2]
 const b=await chromium.launch({channel,args:['--use-angle=swiftshader']})
 console.log(process.platform,channel,b.version())
 try{
- for(const [mode,source] of Object.entries({web:'https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.2',zip:pathToFileURL('jeu/Ne-lui-reponds-pas.html').href})){
+ for(const [mode,source] of Object.entries({web:'https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.3',zip:pathToFileURL('jeu/Ne-lui-reponds-pas.html').href})){
   const page=await b.newPage({viewport:{width:720,height:450},reducedMotion:'reduce'})
   page.setDefaultTimeout(105000)
   const errors=[],requests=[]

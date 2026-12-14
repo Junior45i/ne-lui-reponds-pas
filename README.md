@@ -1,8 +1,8 @@
 # Ne lui réponds pas
 
-[**Jouer à la V2 d’essai**](https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.2) · [Télécharger le ZIP pour Windows et Mac](https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v2.0.0-rc.2/Ne-lui-reponds-pas-v2-rc2.zip)
+[**Jouer à la V2 d’essai**](https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.3) · [Télécharger le ZIP pour Windows et Mac](https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v2.0.0-rc.3/Ne-lui-reponds-pas-v2-rc3.zip)
 
-Cette version d’essai ajoute le carnet de Louis, les deux faces de la cassette et de nouveaux événements. Les décors utilisent des matières retravaillées dans Blender. La page en ligne utilise leurs versions allégées. Le calcul de lumière est provisoire.
+Cette version d’essai reprend les visages, les regards et les expressions des trois personnages principaux dans Blender. Une partie dure environ dix minutes. Le carnet de Louis conserve les indices et les voix que tu as déjà entendus. La page en ligne utilise des matières allégées.
 
 La résolution Automatique privilégie la fluidité. Le réglage fixe 4K concerne la taille de l’image.
 
