@@ -1,14 +1,14 @@
 # Ne lui réponds pas
 
-[**Jouer à la V2 RC5**](https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.5) · [Télécharger le ZIP pour Windows et Mac](https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v2.0.0-rc.5/Ne-lui-reponds-pas-v2-rc5.zip)
+[**Jouer à la V2 RC6**](https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.6) · [Télécharger le ZIP pour Windows et Mac](https://github.com/Junior45i/ne-lui-reponds-pas/releases/download/v2.0.0-rc.6/Ne-lui-reponds-pas-v2-rc6.zip)
 
-La RC5 ajoute une créature animée dans Blender, de nouvelles rencontres et des sons qui suivent tes mouvements. La façon dont tu regardes derrière toi, ouvres les portes et choisis ta cachette peut changer le déroulement de la partie. Le carnet de Louis conserve les indices et les voix que tu as déjà entendus. La page en ligne utilise des matières allégées.
+La RC6 fait réagir l’appartement à ton regard, à ce que tu éclaires et au souffle de Louis. Deux nouveaux personnages ont été créés dans Blender. Les voix, les bruits et les apparitions peuvent changer selon ton parcours. Le carnet garde tes indices jusqu’à la fin de la partie. Le jeu utilise uniquement les gestes du personnage. Il ne demande aucun accès au micro ni à la caméra.
 
 La résolution Automatique privilégie la fluidité. Le réglage fixe 4K concerne la taille de l’image.
 
 Bruxelles, 2 h 13. Tu viens reprendre les affaires de ta mère. Son numéro s’affiche sur ton téléphone.
 
-Jeu d’horreur en français, à la première personne, pour adultes. Une partie dure environ dix minutes. Le jeu évoque le deuil et comporte des poursuites, des apparitions soudaines, des cris et des lumières vacillantes.
+Jeu d’horreur en français, à la première personne, pour adultes. Une partie dure environ dix minutes. Le jeu évoque le deuil et comporte des visages déformés, des poursuites, des apparitions soudaines, des cris et des lumières vacillantes.
 
 **Réglages → Sursauts et cris** est sur **Intenses** par défaut. Choisis **Atténués** pour garder les visages à distance et baisser les cris, ou **Désactivés** pour retirer les sursauts scénarisés. Tu peux modifier ce choix en pause avec **P** ou **Échap**. Pour revenir aussitôt au titre, appuie sur **X**. Les mouvements, les flashs et le volume général se règlent séparément.
 
@@ -21,9 +21,10 @@ Sous Windows, pour jouer hors ligne, sélectionne **Extraire tout** sur le ZIP. 
 | Marcher et regarder | ZQSD ou WASD, puis souris ou flèches |
 | Interagir ou reposer | E ou clic |
 | Entrouvrir | Maintenir E devant la porte et glisser la souris |
-| Écouter à la porte | Maintenir R |
+| Écouter à la porte ou regarder par le judas | Maintenir R |
+| Retenir le souffle de Louis dans une cachette | Maintenir R ou activer le souffle automatique dans Réglages |
 | Courir, s’accroupir | Maj, C |
-| Lampe | F |
+| Lampe ou photo de famille à contre-jour | F |
 | Carnet et enregistrements | J |
 | Photo reçue ou autre journal | T |
 | Agrandir une pièce lue | Molette ou + |

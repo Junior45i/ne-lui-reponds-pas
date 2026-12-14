@@ -4,7 +4,7 @@ const sha=process.env.GITHUB_SHA
 assert.match(sha,/^[a-f0-9]{40}$/)
 const raw='https://raw.githubusercontent.com/Junior45i/ne-lui-reponds-pas/'+sha+'/'
 const paths={}
-for(const key of ['parquet.jpg','flat.glb','tenant.glb','figures.glb','rampante.glb','cour.glb',...readdirSync('gi').map(name=>'gi/'+name)]){
+for(const key of ['parquet.jpg','flat.glb','tenant.glb','figures.glb','rampante.glb','doublure.glb','muette.glb','toile.glb','cour.glb',...readdirSync('gi').map(name=>'gi/'+name)]){
  paths[key]=raw+key
 }
 mkdirSync('site',{recursive:true})
