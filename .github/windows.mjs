@@ -5,7 +5,7 @@ const channel=process.argv[2]
 const b=await chromium.launch({channel,args:['--use-angle=swiftshader']})
 console.log(process.platform,channel,b.version())
 try{
- for(const [mode,source] of Object.entries({web:'https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.4',zip:pathToFileURL('jeu/Ne-lui-reponds-pas.html').href})){
+ for(const [mode,source] of Object.entries({web:'https://junior45i.github.io/ne-lui-reponds-pas/?v=2.0.0-rc.5',zip:pathToFileURL('jeu/Ne-lui-reponds-pas.html').href})){
   const page=await b.newPage({viewport:{width:720,height:450},reducedMotion:'reduce'})
   page.setDefaultTimeout(105000)
   const errors=[],requests=[]
@@ -23,6 +23,7 @@ try{
     return value
    }
   })
+  if(mode==='zip')await page.context().setOffline(true)
   await page.goto(source)
   await page.waitForFunction(()=>!document.querySelector('#play').disabled||/WebGL|Indisponible/.test(document.querySelector('#play').textContent))
   assert.equal(await page.textContent('#play'),'Entrer')
@@ -32,14 +33,14 @@ try{
    return [gl.getParameter(gl.VERSION),gl.getParameter(ext?.UNMASKED_RENDERER_WEBGL||gl.RENDERER)]
   })
   console.log(mode,renderer)
-  assert.equal(await page.textContent('#buildID'),'V2 RC4')
+  assert.equal(await page.textContent('#buildID'),'V2 RC5')
   await page.click('#settings')
   assert.equal(await page.inputValue('#frights'),'1')
   await page.selectOption('#frights','0.4')
   await page.click('#options .back')
   await page.click('#play')
   await page.waitForSelector('#hud:visible')
-  await page.waitForFunction(()=>window.decoded===95)
+  await page.waitForFunction(()=>window.decoded===104)
   await page.keyboard.press('e')
   await page.keyboard.down('w')
   await page.evaluate(async()=>{for(let i=0;i<24;i++)await new Promise(requestAnimationFrame)})
@@ -63,7 +64,7 @@ try{
   await page.waitForSelector('#hud:visible')
   if(mode==='zip')assert.equal(requests.length,0)
   else{
-   for(const name of ['bris.glb','miroir.mp3','cisaille.mp3','devore.mp3','amorce.mp3','placard.mp3','etouffe.mp3']){
+   for(const name of ['bris.glb','rampante.glb','ruee.mp3','ensemble.mp3','place.mp3','miroir.mp3','cisaille.mp3','devore.mp3','amorce.mp3','placard.mp3','etouffe.mp3']){
     assert.ok(requests.some(url=>new URL(url).pathname.endsWith('/'+name)),name)
    }
   }
